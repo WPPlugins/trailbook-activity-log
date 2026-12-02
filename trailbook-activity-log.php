@@ -3,7 +3,7 @@
  * Plugin Name:       TrailBook - Activity Log
  * Plugin URI:        https://quietplugins.com/trailbook/
  * Description:       A calm, readable activity log: who changed which page, which plugins were updated or removed, and which settings changed.
- * Version:           0.1.1
+ * Version:           0.1.2
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Author:            Quiet Plugins
@@ -15,7 +15,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'TRAILBOOK_VERSION', '0.1.1' );
+define( 'TRAILBOOK_VERSION', '0.1.2' );
 define( 'TRAILBOOK_FILE', __FILE__ );
 define( 'TRAILBOOK_DIR', plugin_dir_path( __FILE__ ) );
 define( 'TRAILBOOK_URL', plugin_dir_url( __FILE__ ) );

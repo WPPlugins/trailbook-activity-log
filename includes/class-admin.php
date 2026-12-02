@@ -38,6 +38,7 @@ class Admin {
 			'order'   => 20,
 			'dashicon' => 'dashicons-book-alt',
 			'help'    => 'https://quietplugins.com/trailbook/help/',
+			'reviews' => 'https://wordpress.org/support/plugin/trailbook-activity-log/reviews/#new-post',
 			'color'   => '#0f766e', // TrailBook teal, on its reports.
 			// Shown once, quietly, in our own Settings tab. TrailBook Pro sets 'active'.
 			'pro'     => array(

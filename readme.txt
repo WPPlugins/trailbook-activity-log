@@ -4,7 +4,7 @@ Tags: activity log, audit log, user activity, history, changes
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 0.1.1
+Stable tag: 0.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -89,6 +89,9 @@ It works with WordPress's own privacy tools: Tools > Export Personal Data includ
 3. Settings: how long to keep history, who can see the log, and the optional extras.
 
 == Changelog ==
+
+= 0.1.2 =
+* A link to leave a review on WordPress.org at the bottom of TrailBook's screen.
 
 = 0.1.1 =
 * "Forever" is a choice under "Keep history for".
