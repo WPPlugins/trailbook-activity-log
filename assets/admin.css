@@ -1,0 +1,91 @@
+/* TrailBook: the timeline. The header, tabs, buttons and fields come from quiet-core. */
+
+.trailbook-filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 20px; }
+.trailbook-filters input[type="search"] { min-width: 240px; }
+.trailbook-reset { margin-left: 4px; }
+
+.trailbook-log { max-width: 960px; }
+
+.qp-wrap .trailbook-day {
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: .05em;
+	color: #5b6680;
+	margin: 28px 0 8px;
+}
+.qp-wrap .trailbook-day:first-child { margin-top: 0; }
+
+.trailbook-items {
+	list-style: none;
+	margin: 0;
+	padding: 4px 20px;
+	background: #fff;
+	border: 1px solid #e6e9f0;
+	border-radius: 14px;
+}
+
+.trailbook-item {
+	display: grid;
+	grid-template-columns: 32px 1fr auto;
+	gap: 14px;
+	align-items: start;
+	padding: 14px 0;
+	margin: 0;
+	border-top: 1px solid #f0f2f6;
+}
+.trailbook-item:first-child { border-top: 0; }
+
+/* Time sits on the right, like a message list. */
+.trailbook-item time {
+	grid-column: 3;
+	grid-row: 1;
+	color: #5b6680;
+	font-size: 13px;
+	font-variant-numeric: tabular-nums;
+	padding-top: 6px;
+}
+
+.trailbook-avatar {
+	grid-column: 1;
+	grid-row: 1;
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+	display: grid;
+	place-items: center;
+	font-size: 12px;
+	font-weight: 600;
+	color: hsl(var(--tb-hue, 210) 50% 26%);
+	background: hsl(var(--tb-hue, 210) 65% 93%);
+}
+.trailbook-actor-cron,
+.trailbook-actor-cli,
+.trailbook-actor-visitor { color: #3c434a; background: #f0f0f1; }
+
+.trailbook-text { grid-column: 2; grid-row: 1; min-width: 0; }
+.trailbook-text p { margin: 0; line-height: 1.5; padding-top: 5px; font-size: 14px; color: #12203d; }
+.trailbook-text strong { font-weight: 600; }
+.trailbook-text .trailbook-meta { color: #5b6680; font-size: 12px; padding-top: 2px; }
+.trailbook-meta span { margin: 0 4px; }
+
+.trailbook-empty {
+	max-width: 960px;
+	background: #fff;
+	border: 1px solid #e6e9f0;
+	border-radius: 14px;
+	padding: 28px;
+	color: #4a5675;
+}
+.trailbook-empty p { margin: 0; font-size: 14px; }
+
+.qp-wrap .tablenav { max-width: 960px; margin-top: 16px; }
+
+@media (max-width: 600px) {
+	.trailbook-item { grid-template-columns: 32px 1fr; }
+	.trailbook-item time { grid-column: 2; grid-row: 2; padding: 0; }
+	.trailbook-filters input[type="search"] { min-width: 0; width: 100%; }
+}
+
+.trailbook-roles { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 8px 0 0 24px; max-width: 640px; }
+.trailbook-viewers:has(input[value="admins"]:checked) .trailbook-roles { opacity: .5; }
